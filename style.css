@@ -1,0 +1,98 @@
+
+body{
+    text-align:center;
+    font-family: 'Comic Sans MS';
+    background-image: url(https://preview.redd.it/phone-wallpaper-kcd2-v0-2ifal6ofl3ke1.png?width=1080&crop=smart&auto=webp&s=acfb5a0a346153c66243813719fb03c799ea297b);
+    background-repeat: no-repeat;
+    background-position: absolute;
+    background-size: 100% 100%;
+    min-height: 2000px;
+}
+hr{
+    border-color:gold;
+    height: 3px;
+    background-color: gold;
+    width: 70%;
+
+}
+h2{
+    margin-left: -43%;
+    font-size: 20px;
+}
+.first{
+    margin-top: 50px;
+}
+.paragarph{
+    width: 35%;
+}
+#apu{
+    width: 35%;
+    margin-top: 25px;
+    height: 17%;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+.second{
+    font-size: 20px;
+    margin-left: 43%;
+}
+.video{
+    width: 80%;
+    height: 720px;
+    margin-top: 50px;
+    margin-left: 0%;
+    margin-bottom: 30px;
+}
+.webpage{
+    margin-top: 30px;
+    width: 80%;
+    height: 80%;
+    margin-left: 10%;
+    background: rgb(0, 0, 50);
+    color:gold;
+    border: 5px solid gold;
+    border-radius: 15%;
+    margin-bottom: 30px;
+}
+.self{
+    color: darkgoldenrod;
+    text-decoration: none;
+    font-size: 18px;
+}
+.other{
+    color: goldenrod;
+    font-size: 18px;
+}
+.left_link{
+    padding-right: 100px;
+}
+.h2_secondary{
+    margin-top: 20px;
+    margin-left: 0%;
+}
+.Option{
+    border: 3px solid gold;
+    margin: 15px 20px;
+    border-radius: 50px;
+    min-height: 500px;
+}
+#main_romances{
+    box-sizing: border-box;
+    display: flex;
+    margin-left: 5%;
+    margin-right: 5%;
+    height: 600px;
+    
+}
+.Option{
+    width: 300px;
+    height: 400px;
+}
+.Romimg{
+    height: 180px;
+    width: 100%;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
